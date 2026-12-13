@@ -2,7 +2,7 @@ class Oss < Formula
   desc "Maintainer workbench: reads any repo, runs what needs running, remembers what you worked out"
   homepage "https://ubuos.com"
   license "Apache-2.0"
-  version "4.10.6"
+  version "4.11.1"
 
   # Self-contained: the archive carries its own Java runtime, so there is no
   # depends_on "openjdk" any more. "First install Java 17" was a strange thing to
@@ -13,15 +13,15 @@ class Oss < Formula
   # would produce a runtime that looks right and does not run.
   on_macos do
     on_arm do
-      url "https://github.com/ramanathan1504/oss-cli/releases/download/v4.10.6/oss-macos-arm64.tar.gz"
-      sha256 "5d9e053eb64792d1a122e0018fa79028147493efb9b6ee89a17d4f2bf12b239b"
+      url "https://github.com/ramanathan1504/oss-cli/releases/download/v4.11.1/oss-macos-arm64.tar.gz"
+      sha256 "2cbafc65f0e3777f8d64c5e28f9d2f9d4c765344db60c6489827706699d8c28e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ramanathan1504/oss-cli/releases/download/v4.10.6/oss-linux-x64.tar.gz"
-      sha256 "1ab8f3eaf9bf03b01900b2ce24ab93020a812615128b453dd81cae53b63e5847"
+      url "https://github.com/ramanathan1504/oss-cli/releases/download/v4.11.1/oss-linux-x64.tar.gz"
+      sha256 "24a4a2f84c4e74bf1d4b3fb0d854f7f8ea2437fc9a29463172e238b15e58f364"
     end
   end
 
